@@ -1,4 +1,4 @@
-Welcome to the testandojava wiki!
+# PASSO A PASSO
 
 ### Se não quiser deixar seu nome e e-mail gravados na máquina, use a opção --local (apenas para o repositório atual):
 
@@ -8,10 +8,13 @@ git config user.email "seuemail@exemplo.com"
 
 ### 2. (Opcional) Remova seu nome/e-mail do repositório: Dentro da pasta do repositório:
 
+cmdkey /delete:git:https://github.com
+
 git config --unset user.name
+
 git config --unset user.email
 
-Clone o repositório da organização
+# Clone o repositório da organização
 ### No GitHub, vá até o repositório da organização, clique em "Code" e copie o link HTTPS.
 
 No PowerShell, navegue até a pasta onde quer salvar:
